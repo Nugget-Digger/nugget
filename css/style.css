@@ -1668,3 +1668,44 @@ a {
     width: 100%;
 }
 
+/* ========================================
+   21.5 問題回報表單排版
+======================================== */
+
+.report-form {
+    width: 100%;
+    max-width: 650px;
+    box-sizing: border-box;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+.form-group textarea {
+    min-height: 120px;
+}
+
+.report-submit {
+    width: 100%;
+}
+
