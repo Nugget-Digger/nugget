@@ -1192,3 +1192,39 @@ a {
   }
 
 }
+
+/* ========================================
+   17.首頁分類卡片標題跑馬燈
+======================================== */
+
+/* 標題外框 */
+.marquee-title {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* 跑馬燈文字排列 */
+.marquee-title span {
+  display: inline-block;
+}
+
+/* 第二組文字接在第一組後面 */
+.marquee-title span + span {
+  margin-left: 20px;
+}
+
+/* 滑鼠移到卡片上才開始跑 */
+.feature-card:hover .marquee-title span {
+  animation: titleMarquee 5s linear infinite;
+}
+
+/* 跑馬燈移動 */
+@keyframes titleMarquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
