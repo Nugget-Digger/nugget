@@ -39,8 +39,8 @@ document.addEventListener('DOMContentLoaded', function () {
     return;
   }
 
-  // 同一個分頁工作階段只顯示一次
-  if (sessionStorage.getItem('aaAdShown') === 'true') {
+  // 每次進入非首頁，有 50% 機率顯示廣告
+  if (Math.random() > 0.5) {
     return;
   }
 
@@ -97,9 +97,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // 將廣告加入網頁
   document.body.appendChild(overlay);
-
-  // 記錄已顯示廣告
-  sessionStorage.setItem('aaAdShown', 'true');
 
   // 關閉廣告按鈕
   const closeButton = overlay.querySelector('.ad-close');
