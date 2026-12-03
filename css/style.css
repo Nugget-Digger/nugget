@@ -1457,5 +1457,181 @@ a {
         grid-template-columns: 1fr;
     }
 }
+/* ========================================
+   20. 關於本站頁面
+======================================== */
 
+/* 特別致敬卡片 */
+.tribute-card {
+    padding: 30px;
+
+    background: linear-gradient(145deg, #17213a, #11192b);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+
+    transition: .2s;
+}
+
+.tribute-card:hover {
+    border-color: #8b7cff88;
+    transform: translateY(-3px);
+}
+
+.tribute-card h3 {
+    margin: 10px 0;
+    font-size: 26px;
+
+    background: linear-gradient(90deg, #a59aff, #70c8f3);
+    background-clip: text;
+    color: transparent;
+}
+
+.tribute-card p {
+    max-width: 650px;
+    margin-bottom: 0;
+
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* 問題回報表單 */
+.report-form {
+    max-width: 650px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    padding: 25px;
+
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+}
+
+.report-form label {
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.report-form input,
+.report-form select,
+.report-form textarea {
+    width: 100%;
+    padding: 11px 13px;
+
+    color: var(--text);
+    background: var(--panel2);
+
+    border: 1px solid var(--line);
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    outline: none;
+}
+
+.report-form input:focus,
+.report-form select:focus,
+.report-form textarea:focus {
+    border-color: var(--purple);
+    box-shadow: 0 0 12px #8b7cff22;
+}
+
+.report-form textarea {
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.report-form input::placeholder,
+.report-form textarea::placeholder {
+    color: var(--muted);
+}
+
+/* 隱藏防垃圾訊息欄位 */
+.spam-trap {
+    display: none !important;
+}
+
+/* 送出按鈕 */
+.report-submit {
+    margin-top: 8px;
+    padding: 12px;
+
+    color: white;
+    background: linear-gradient(110deg, #7867ed, #4b83e8);
+
+    border: none;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .2s;
+}
+
+.report-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px #5a5bd344;
+}
+
+
+/* 更新與維護紀錄 */
+.maintenance-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.maintenance-card {
+    padding: 22px;
+
+    background: linear-gradient(145deg, #17213a, #11192b);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+
+    transition: .2s;
+}
+
+.maintenance-card:hover {
+    border-color: #8b7cff88;
+    transform: translateY(-3px);
+}
+
+.maintenance-card h3 {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.maintenance-card p {
+    margin: 0;
+
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* 手機版關於本站 */
+@media (max-width: 760px) {
+
+    .tribute-card {
+        padding: 22px;
+    }
+
+    .report-form {
+        padding: 18px;
+    }
+
+    .maintenance-list {
+        grid-template-columns: 1fr;
+    }
+
+}
 
