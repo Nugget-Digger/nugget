@@ -1,1 +1,300 @@
 
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta
+    name="description"
+    content="關於 AA 攻略站，了解本站理念、創作者致敬及問題回報方式。"
+  >
+
+  <title>關於本站｜AA 攻略站</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/aa favicon.png">
+</head>
+
+<body>
+
+  <!-- 網站頂部導覽列 -->
+  <header class="site-header">
+
+    <a class="brand" href="index.html">
+      <img
+        class="brand-mark"
+        src="images/aa favicon.png"
+        alt="AA攻略站 Logo"
+      >
+
+      <span>
+        攻略站
+        <small>ANIME ADVENTURES</small>
+      </span>
+    </a>
+
+    <button
+      class="menu-toggle"
+      aria-label="切換導覽"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
+
+    <nav class="nav">
+      <a href="index.html">首頁</a>
+      <a href="guides.html">遊戲攻略</a>
+      <a href="characters.html">角色排行榜</a>
+      <a href="updates.html">更新資訊</a>
+      <a class="active" href="about.html">關於本站</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- 頁面主視覺 -->
+    <section class="hero">
+
+      <div class="hero-copy">
+
+        <span class="eyebrow">ABOUT THIS SITE</span>
+
+        <h1>
+          關於本站
+          <br>
+          <em>ABOUT US</em>
+        </h1>
+
+        <p>
+          了解 AA 攻略站的建立理念、特別致敬，
+          以及如何協助我們改善網站內容。
+        </p>
+
+      </div>
+
+      <div class="hero-art">
+
+        <img
+          src="images/aa chinese logo.png"
+          alt="AA 攻略站"
+        >
+
+        <div class="art-tag">
+          ANIME ADVENTURES GUIDE
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- 本站介紹 -->
+    <section class="section">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">OUR PURPOSE</span>
+          <h2>本站介紹</h2>
+          <p>建立一個方便中文玩家查詢遊戲資訊的平台。</p>
+        </div>
+      </div>
+
+      <div class="about-copy">
+
+        <p>
+          Anime Adventures 的遊戲資訊分散在影片、
+          社群與不同網站。本網站希望透過繁體中文整理，
+          將常用攻略、角色推薦及版本更新資訊集中在一起。
+        </p>
+
+        <p>
+          無論是剛接觸遊戲的新手，或是已經熟悉遊戲的玩家，
+          都能透過本站更快速地找到需要的資訊。
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- 特別致敬 -->
+    <section class="section">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">SPECIAL THANKS</span>
+          <h2>特別致敬</h2>
+          <p>感謝持續分享遊戲資訊的創作者。</p>
+        </div>
+      </div>
+
+      <div class="tribute-card">
+
+        <span class="card-kicker">YOUTUBE CREATOR</span>
+
+        <h3>修空空</h3>
+
+        <p>
+          致敬每一位熱愛 Anime Adventures 的創作者。
+          感謝持續製作遊戲攻略、角色介紹與更新影片，
+          讓更多玩家能夠認識這款遊戲。
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- 問題回報 -->
+    <section class="section">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">REPORT A PROBLEM</span>
+          <h2>問題回報</h2>
+          <p>
+            發現兌換碼失效、攻略錯誤或網站異常？
+            歡迎提供資訊，協助我們改善網站。
+          </p>
+        </div>
+      </div>
+
+      <form
+        class="report-form"
+        action="https://formspree.io/f/請替換成你的表單ID"
+        method="POST"
+      >
+
+        <label for="report-email">
+          電子郵件（必填）
+        </label>
+
+        <input
+          type="email"
+          id="report-email"
+          name="email"
+          placeholder="請輸入你的 Email"
+          required
+        >
+
+
+        <label for="report-type">
+          回報類型（必填）
+        </label>
+
+        <select
+          id="report-type"
+          name="回報類型"
+          required
+        >
+          <option value="">請選擇問題類型</option>
+          <option value="兌換碼已失效">兌換碼已失效</option>
+          <option value="攻略內容錯誤">攻略內容錯誤</option>
+          <option value="角色排行榜問題">角色排行榜問題</option>
+          <option value="網站功能異常">網站功能異常</option>
+          <option value="其他問題">其他問題</option>
+        </select>
+
+
+        <label for="report-code">
+          相關 CODE（選填）
+        </label>
+
+        <input
+          type="text"
+          id="report-code"
+          name="相關CODE"
+          placeholder="例如：UPDATECODE"
+        >
+
+
+        <label for="report-message">
+          問題描述（必填）
+        </label>
+
+        <textarea
+          id="report-message"
+          name="問題描述"
+          rows="5"
+          placeholder="請詳細描述遇到的問題..."
+          required
+        ></textarea>
+
+
+        <!-- 防垃圾訊息欄位 -->
+        <input
+          type="text"
+          name="_gotcha"
+          class="spam-trap"
+          tabindex="-1"
+          autocomplete="off"
+        >
+
+        <input
+          type="hidden"
+          name="_subject"
+          value="AA 攻略站｜收到新的問題回報"
+        >
+
+        <button type="submit" class="report-submit">
+          送出回報 →
+        </button>
+
+      </form>
+
+    </section>
+
+
+    <!-- 更新與維護紀錄 -->
+    <section class="section">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">CHANGELOG</span>
+          <h2>更新與維護紀錄</h2>
+          <p>持續改善網站內容與使用體驗。</p>
+        </div>
+      </div>
+
+      <div class="maintenance-list">
+
+        <article class="maintenance-card">
+          <span class="card-kicker">WEBSITE</span>
+          <h3>網站初期建置</h3>
+          <p>建立首頁、遊戲攻略、角色排行榜及更新資訊頁面。</p>
+        </article>
+
+        <article class="maintenance-card">
+          <span class="card-kicker">FEATURE</span>
+          <h3>新增網站功能</h3>
+          <p>加入影片展示、更新資訊搜尋及兌換碼整理。</p>
+        </article>
+
+        <article class="maintenance-card">
+          <span class="card-kicker">IMPROVEMENT</span>
+          <h3>持續維護與改善</h3>
+          <p>依照遊戲版本及玩家回報，更新網站內容與功能。</p>
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- 網站頁尾 -->
+  <footer class="footer">
+    <span>AA 攻略站 · Anime Adventures Guide</span>
+    <span>非官方玩家整理網站。</span>
+  </footer>
+
+
+  <!-- 載入 JavaScript -->
+  <script src="css/site.js"></script>
+
+</body>
+</html>
+
