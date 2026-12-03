@@ -1297,3 +1297,71 @@ a {
   }
 }
 
+/* ========================================
+   18. 更新資訊搜尋欄
+======================================== */
+
+.update-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  max-width: 500px;
+  padding: 12px 16px;
+  margin-bottom: 8px;
+
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+
+  transition: .2s;
+}
+
+.update-search:focus-within {
+  border-color: var(--purple);
+  box-shadow: 0 0 15px #8b7cff22;
+}
+
+.search-icon {
+  color: var(--purple);
+  font-size: 24px;
+}
+
+.update-search input {
+  width: 100%;
+
+  background: transparent;
+  border: none;
+  outline: none;
+
+  color: var(--text);
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.update-search input::placeholder {
+  color: var(--muted);
+}
+
+.search-result {
+  color: var(--muted);
+  font-size: 11px;
+  margin: 0 0 18px;
+}
+
+/* 搜尋沒有結果時 */
+.update-empty {
+  display: none;
+
+  padding: 30px 15px;
+  text-align: center;
+
+  color: var(--muted);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+
+  font-size: 13px;
+}
+
+
