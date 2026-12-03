@@ -126,3 +126,65 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
 });
+
+/* ========================================
+   03. 更新資訊即時搜尋
+======================================== */
+
+document.addEventListener('DOMContentLoaded', function () {
+
+  const searchInput = document.querySelector('#updateSearch');
+  const updateCards = document.querySelectorAll('.update-card');
+  const searchResult = document.querySelector('#searchResult');
+  const updateList = document.querySelector('.update-list');
+
+  // 如果目前頁面沒有搜尋欄，就不執行
+  if (!searchInput || !updateList) {
+    return;
+  }
+
+  // 建立沒有搜尋結果時的提示
+  const emptyMessage = document.createElement('div');
+  emptyMessage.className = 'update-empty';
+  emptyMessage.textContent = '找不到相關更新資訊，請嘗試其他關鍵字。';
+
+  updateList.after(emptyMessage);
+
+  // 即時搜尋
+  searchInput.addEventListener('input', function () {
+
+    const keyword = searchInput.value
+      .trim()
+      .toLowerCase();
+
+    let visibleCount = 0;
+
+    updateCards.forEach(function (card) {
+
+      const content = card.textContent.toLowerCase();
+
+      const matched = content.includes(keyword);
+
+      card.style.display = matched ? '' : 'none';
+
+      if (matched) {
+        visibleCount++;
+      }
+
+    });
+
+    // 更新搜尋結果數量
+    searchResult.textContent =
+      `找到 ${visibleCount} 筆更新資訊`;
+
+    // 顯示或隱藏無搜尋結果提示
+    emptyMessage.style.display =
+      visibleCount === 0 ? 'block' : 'none';
+
+  });
+
+  // 初始顯示全部更新資訊
+  searchResult.textContent =
+    `目前共有 ${updateCards.length} 筆更新資訊`;
+
+});
