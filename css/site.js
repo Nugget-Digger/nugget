@@ -188,3 +188,47 @@ document.addEventListener('DOMContentLoaded', function () {
     `目前共有 ${updateCards.length} 筆更新資訊`;
 
 });
+
+/* ========================================
+   04. 兌換碼一鍵複製
+======================================== */
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    const copyButtons = document.querySelectorAll('.copy-coupon');
+
+    copyButtons.forEach(function (button) {
+
+        button.addEventListener('click', async function () {
+
+            const card = button.closest('.coupon-card');
+            const code = card.querySelector('.coupon-code').textContent.trim();
+
+            try {
+
+                await navigator.clipboard.writeText(code);
+
+                button.textContent = '已複製';
+                button.disabled = true;
+
+                setTimeout(function () {
+                    button.textContent = '複製';
+                    button.disabled = false;
+                }, 1500);
+
+            } catch (error) {
+
+                button.textContent = '複製失敗';
+
+                setTimeout(function () {
+                    button.textContent = '複製';
+                }, 1500);
+
+            }
+
+        });
+
+    });
+
+});
+
