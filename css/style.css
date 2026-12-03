@@ -1306,9 +1306,9 @@ a {
   align-items: center;
   gap: 8px;
 
-  width: 260px;
-  padding: 5px 10px;
-  margin-bottom: 8px;
+  width: 200px;
+  padding: 3px 8px;
+  margin-bottom: 6px;
 
   background: var(--panel);
   border: 1px solid var(--line);
