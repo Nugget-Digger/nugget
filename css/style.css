@@ -1364,4 +1364,98 @@ a {
   font-size: 13px;
 }
 
+/* ========================================
+   19. 最新兌換碼
+======================================== */
+
+.coupon-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.coupon-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding: 18px 20px;
+
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+
+    transition: .2s;
+}
+
+.coupon-card:hover {
+    border-color: #8b7cff88;
+    transform: translateY(-2px);
+}
+
+.coupon-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.coupon-code {
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: .05em;
+    color: var(--text);
+}
+
+.coupon-status {
+    font-size: 10px;
+    padding: 3px 9px;
+    border-radius: 20px;
+}
+
+.coupon-status.valid {
+    color: #75dfae;
+    background: #36bd801c;
+}
+
+.coupon-status.expired {
+    color: #a2acc7;
+    background: #a2acc71c;
+}
+
+.copy-coupon {
+    padding: 8px 15px;
+
+    border: 1px solid var(--line);
+    border-radius: 7px;
+
+    background: #8177ff20;
+    color: #b9adff;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .2s;
+}
+
+.copy-coupon:hover {
+    background: #8177ff45;
+    border-color: var(--purple);
+}
+
+.copy-coupon:disabled {
+    opacity: .6;
+    cursor: default;
+}
+
+/* 手機版兌換碼 */
+@media (max-width: 760px) {
+    .coupon-list {
+        grid-template-columns: 1fr;
+    }
+}
+
 
