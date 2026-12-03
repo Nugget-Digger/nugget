@@ -72,7 +72,7 @@ document.addEventListener('DOMContentLoaded', function () {
       </button>
 
       <span class="ad-label">
-        ADVERTISEMENT
+        廣告示意
       </span>
 
       <div class="ad-banner">
