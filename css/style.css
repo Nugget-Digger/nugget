@@ -1304,15 +1304,15 @@ a {
 .update-search {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 
-  max-width: 360px;
-  padding: 8px 13px;
+  width: 260px;
+  padding: 5px 10px;
   margin-bottom: 8px;
 
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 9px;
+  border-radius: 8px;
 
   transition: .2s;
 }
