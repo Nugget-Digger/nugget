@@ -1209,18 +1209,24 @@ a {
 }
 
 .marquee-track span {
-  display: block;
   flex: 0 0 auto;
-  min-width: 100%;
-  width: max-content;
+  width: 100%;
 }
 
-/* 滑鼠移到卡片上才開始跑 */
+/* 平常只顯示第一組 */
+.marquee-track span + span {
+  visibility: hidden;
+}
+
+/* 滑鼠移上去才開始跑 */
+.feature-card:hover .marquee-track span + span {
+  visibility: visible;
+}
+
 .feature-card:hover .marquee-track {
   animation: aaMarquee 4s linear infinite;
 }
 
-/* 無縫循環移動 */
 @keyframes aaMarquee {
   from {
     transform: translateX(0);
@@ -1230,4 +1236,3 @@ a {
     transform: translateX(-50%);
   }
 }
-
