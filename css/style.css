@@ -1208,25 +1208,28 @@ a {
   width: max-content;
 }
 
+/* 每組文字保持相同寬度 */
 .marquee-track span {
+  display: block;
   flex: 0 0 auto;
   width: 100%;
 }
 
-/* 平常只顯示第一組 */
+/* 平常隱藏第二組 */
 .marquee-track span + span {
   visibility: hidden;
 }
 
-/* 滑鼠移上去才開始跑 */
+/* 滑鼠移上卡片才開始跑 */
 .feature-card:hover .marquee-track span + span {
   visibility: visible;
 }
 
 .feature-card:hover .marquee-track {
-  animation: aaMarquee 4s linear infinite;
+  animation: aaMarquee 2.5s linear infinite;
 }
 
+/* 無縫循環 */
 @keyframes aaMarquee {
   from {
     transform: translateX(0);
@@ -1236,3 +1239,4 @@ a {
     transform: translateX(-50%);
   }
 }
+
