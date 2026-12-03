@@ -1198,43 +1198,38 @@ a {
    17.首頁分類卡片標題跑馬燈
 ======================================== */
 
+
 .marquee-title {
   overflow: hidden;
   white-space: nowrap;
 }
 
 .marquee-track {
-  display: flex;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: max-content;
   width: max-content;
 }
 
-/* 每組文字保持相同寬度 */
 .marquee-track span {
-  display: block;
-  flex: 0 0 auto;
-  width: 100%;
+  padding-right: 24px;
 }
 
-/* 平常隱藏第二組 */
+/* 平常只顯示第一組 */
 .marquee-track span + span {
   visibility: hidden;
 }
 
-/* 滑鼠移上卡片才開始跑 */
+/* 滑鼠移上去才開始跑 */
 .feature-card:hover .marquee-track span + span {
   visibility: visible;
 }
 
 .feature-card:hover .marquee-track {
-  animation: aaMarquee 2.5s linear infinite;
+  animation: aaMarquee 2s linear infinite;
 }
 
-/* 無縫循環 */
 @keyframes aaMarquee {
-  from {
-    transform: translateX(0);
-  }
-
   to {
     transform: translateX(-50%);
   }
