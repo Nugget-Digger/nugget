@@ -161,88 +161,82 @@
         </div>
       </div>
 
-      <form
-        class="report-form"
-        action="https://formspree.io/f/xaejwqnq"
-        method="POST"
-      >
+      
+<form
+  class="report-form"
+  action="https://formspree.io/f/xaejwqnq"
+  method="POST"
+>
 
-        <label for="report-email">
-          電子郵件（必填）
-        </label>
+  <div class="form-group">
+    <label for="report-email">電子郵件（必填）</label>
+    <input
+      type="email"
+      id="report-email"
+      name="email"
+      placeholder="請輸入你的 Email"
+      required
+    >
+  </div>
 
-        <input
-          type="email"
-          id="report-email"
-          name="email"
-          placeholder="請輸入你的 Email"
-          required
-        >
+  <div class="form-group">
+    <label for="report-type">回報類型（必填）</label>
+    <select
+      id="report-type"
+      name="回報類型"
+      required
+    >
+      <option value="">請選擇問題類型</option>
+      <option value="兌換碼已失效">兌換碼已失效</option>
+      <option value="攻略內容錯誤">攻略內容錯誤</option>
+      <option value="角色排行榜問題">角色排行榜問題</option>
+      <option value="網站功能異常">網站功能異常</option>
+      <option value="其他問題">其他問題</option>
+    </select>
+  </div>
 
+  <div class="form-group">
+    <label for="report-code">相關 CODE（選填）</label>
+    <input
+      type="text"
+      id="report-code"
+      name="相關CODE"
+      placeholder="例如：UPDATECODE"
+    >
+  </div>
 
-        <label for="report-type">
-          回報類型（必填）
-        </label>
+  <div class="form-group">
+    <label for="report-message">問題描述（必填）</label>
+    <textarea
+      id="report-message"
+      name="問題描述"
+      rows="5"
+      placeholder="請詳細描述遇到的問題..."
+      required
+    ></textarea>
+  </div>
 
-        <select
-          id="report-type"
-          name="回報類型"
-          required
-        >
-          <option value="">請選擇問題類型</option>
-          <option value="兌換碼已失效">兌換碼已失效</option>
-          <option value="攻略內容錯誤">攻略內容錯誤</option>
-          <option value="角色排行榜問題">角色排行榜問題</option>
-          <option value="網站功能異常">網站功能異常</option>
-          <option value="其他問題">其他問題</option>
-        </select>
+  <!-- 防垃圾訊息欄位 -->
+  <input
+    type="text"
+    name="_gotcha"
+    class="spam-trap"
+    tabindex="-1"
+    autocomplete="off"
+  >
 
+  <input
+    type="hidden"
+    name="_subject"
+    value="AA 攻略站｜收到新的問題回報"
+  >
 
-        <label for="report-code">
-          相關 CODE（選填）
-        </label>
+  <button type="submit" class="report-submit">
+    送出回報 →
+  </button>
 
-        <input
-          type="text"
-          id="report-code"
-          name="相關CODE"
-          placeholder="例如：UPDATECODE"
-        >
+</form>
 
-
-        <label for="report-message">
-          問題描述（必填）
-        </label>
-
-        <textarea
-          id="report-message"
-          name="問題描述"
-          rows="5"
-          placeholder="請詳細描述遇到的問題..."
-          required
-        ></textarea>
-
-
-        <!-- 防垃圾訊息欄位 -->
-        <input
-          type="text"
-          name="_gotcha"
-          class="spam-trap"
-          tabindex="-1"
-          autocomplete="off"
-        >
-
-        <input
-          type="hidden"
-          name="_subject"
-          value="AA 攻略站｜收到新的問題回報"
-        >
-
-        <button type="submit" class="report-submit">
-          送出回報 →
-        </button>
-
-      </form>
 
     </section>
 
