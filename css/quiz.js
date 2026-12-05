@@ -216,6 +216,76 @@ const quizQuestions = [
         answer: 3,
         explanation: "Summon是召喚的意思，學好英文也很重要。"
     }
+{
+        question: "我第一次加入遊戲，應該先遊玩哪個模式?",
+        image: "",
+
+        options: [
+            "Story",
+            "Raid",
+            "Tournament",
+            "Legend Stage"
+        ],
+
+        answer: 0,
+        explanation: "應該先推主線關卡，後面才能解鎖其他模式。"
+    }
+{
+        question: "Special卡池的保底是多少抽?",
+        image: "",
+
+        options: [
+            "300",
+            "500",
+            "100",
+            "以上皆非"
+        ],
+
+        answer: 3,
+        explanation: "答案是400抽，也就是需要20,000寶石(VIP 16,000)"
+    }
+{
+        question: "以下角色誰可以負責賺錢?",
+        image: "",
+
+        options: [
+            "Iceclaw (葛力姆喬)",
+            "Snow Reaper (露琪亞)",
+            "Elf Mage (芙莉蓮)",
+            "Bulby (布馬)"
+        ],
+
+        answer: 3,
+        explanation: "上面三隻全是輸出角，按照動漫來看布馬是唯一沒有戰鬥能力的，能選錯也是神了。"
+    }
+{
+        question: "以下角色誰可以提供全隊Buff?",
+        image: "",
+
+        options: [
+            "Commander (艾爾文)",
+            "Carrot (悟空)",
+            "Elf Mage (芙莉蓮)",
+            "Bulby (布馬)"
+        ],
+
+        answer: 0,
+        explanation: "只有艾爾文可以上Buff，悟空跟芙莉蓮都是輸出角，布馬是錢塔。"
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
 
     // 之後繼續新增，直到總共 20 題
 
