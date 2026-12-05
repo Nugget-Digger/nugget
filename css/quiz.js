@@ -259,7 +259,7 @@ const quizQuestions = [
         explanation: "上面三隻全是輸出角，按照動漫來看布馬是唯一沒有戰鬥能力的，能選錯也是神了。"
     }
 {
-        question: "以下角色誰可以提供全隊Buff?",
+        question: "以下角色誰可以提供全隊物理Buff?",
         image: "",
 
         options: [
@@ -270,9 +270,36 @@ const quizQuestions = [
         ],
 
         answer: 0,
-        explanation: "只有艾爾文可以上Buff，悟空跟芙莉蓮都是輸出角，布馬是錢塔。"
+        explanation: "只有艾爾文可以上物理Buff，悟空跟芙莉蓮都是輸出角，布馬是錢塔。"
     }
+{
+        question: "在絕大部分的關卡，最適合輸出角的特質是什麼?",
+        image: "",
 
+        options: [
+            "Unique",
+            "Golden",
+            "Celestial",
+            "Godspeed"
+        ],
+
+        answer: 0,
+        explanation: "Unique(皇冠)可以使一隻角色的輸出能力平均提升344.4%，是大多數關卡最適合輸出角的特質。"
+    }
+{
+        question: "在絕大部分的關卡，最適合錢塔的特質是什麼?",
+        image: "",
+
+        options: [
+            "Divine",
+            "Golden",
+            "Celestial",
+            "Godspeed"
+        ],
+
+        answer: 1,
+        explanation: "Golden(黃金)可以使一隻角色的賺錢能力提升20%，是最適合錢塔的特質。"
+    }
 
 
 
