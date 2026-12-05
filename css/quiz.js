@@ -39,3 +39,36 @@ const quizQuestions = [
     // 之後繼續新增，直到總共 20 題
 
 ];
+
+
+// ========================================
+// 題庫格式測試
+// ========================================
+
+console.log("題庫總數：", quizQuestions.length);
+
+quizQuestions.forEach((item, index) => {
+
+    console.log(`第 ${index + 1} 題：`, item.question);
+
+    // 檢查選項是否為四個
+    console.log(
+        "選項數量：",
+        item.options.length
+    );
+
+    // 檢查正確答案編號
+    console.log(
+        "正確答案：",
+        item.options[item.answer]
+    );
+
+    // 檢查圖片
+    if (item.image) {
+        console.log("圖片路徑：", item.image);
+    } else {
+        console.log("沒有圖片");
+    }
+
+});
+
