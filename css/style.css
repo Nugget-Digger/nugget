@@ -1596,6 +1596,16 @@ a {
     flex: 0 0 280px;
 }
 
+.maintenance-card {
+    padding: 22px;
+
+    background: linear-gradient(145deg, #17213a, #11192b);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+
+    transition: .2s;
+}
+
 .maintenance-card:hover {
     border-color: #8b7cff88;
     transform: translateY(-3px);
