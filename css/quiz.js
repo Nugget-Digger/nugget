@@ -40,35 +40,271 @@ const quizQuestions = [
 
 ];
 
+// ========================================
+// AA 知識挑戰 - 答題系統
+// ========================================
+
+// 遊戲狀態
+let currentQuestions = [];
+let currentQuestionIndex = 0;
+let score = 0;
+let hasAnswered = false;
+
+// 取得 HTML 元素
+const progressText = document.getElementById("quiz-progress");
+const scoreText = document.getElementById("quiz-score");
+const progressFill = document.getElementById("quiz-progress-fill");
+
+const questionNumber = document.getElementById("question-number");
+const questionTitle = document.getElementById("question-title");
+
+const imageArea = document.getElementById("quiz-image-area");
+const questionImage = document.getElementById("question-image");
+
+const optionsArea = document.getElementById("quiz-options");
+const feedbackArea = document.getElementById("quiz-feedback");
+
+const startButton = document.getElementById("quiz-start");
+const nextButton = document.getElementById("quiz-next");
+
 
 // ========================================
-// 題庫格式測試
+// 隨機抽取題目
 // ========================================
 
-console.log("題庫總數：", quizQuestions.length);
+function shuffleQuestions(questions) {
 
-quizQuestions.forEach((item, index) => {
+    const shuffled = [...questions];
 
-    console.log(`第 ${index + 1} 題：`, item.question);
+    for (let i = shuffled.length - 1; i > 0; i--) {
 
-    // 檢查選項是否為四個
-    console.log(
-        "選項數量：",
-        item.options.length
-    );
+        const j = Math.floor(Math.random() * (i + 1));
 
-    // 檢查正確答案編號
-    console.log(
-        "正確答案：",
-        item.options[item.answer]
-    );
+        [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
 
-    // 檢查圖片
-    if (item.image) {
-        console.log("圖片路徑：", item.image);
-    } else {
-        console.log("沒有圖片");
     }
 
-});
+    return shuffled;
+}
+
+
+// ========================================
+// 開始遊戲
+// ========================================
+
+function startQuiz() {
+
+    if (quizQuestions.length === 0) {
+        alert("目前沒有題目！");
+        return;
+    }
+
+    // 隨機抽題，最多抽取 10 題
+    currentQuestions = shuffleQuestions(quizQuestions).slice(0, 10);
+
+    currentQuestionIndex = 0;
+    score = 0;
+    hasAnswered = false;
+
+    scoreText.textContent = "0 分";
+
+    startButton.hidden = true;
+    nextButton.hidden = true;
+
+    showQuestion();
+
+}
+
+
+// ========================================
+// 顯示題目
+// ========================================
+
+function showQuestion() {
+
+    const question = currentQuestions[currentQuestionIndex];
+
+    hasAnswered = false;
+
+    // 更新題目進度
+    questionNumber.textContent =
+        `第 ${currentQuestionIndex + 1} 題`;
+
+    progressText.textContent =
+        `${currentQuestionIndex + 1} / ${currentQuestions.length}`;
+
+    progressFill.style.width =
+        `${((currentQuestionIndex + 1) / currentQuestions.length) * 100}%`;
+
+    // 顯示題目
+    questionTitle.textContent = question.question;
+
+    // 顯示圖片或隱藏圖片區域
+    if (question.image) {
+
+        imageArea.hidden = false;
+        questionImage.src = question.image;
+
+        questionImage.onerror = function () {
+            imageArea.hidden = true;
+        };
+
+    } else {
+
+        imageArea.hidden = true;
+        questionImage.src = "";
+
+    }
+
+    // 清除上一題的回饋
+    feedbackArea.hidden = true;
+    feedbackArea.className = "quiz-feedback";
+    feedbackArea.textContent = "";
+
+    // 顯示四個選項
+    optionsArea.innerHTML = "";
+
+    question.options.forEach((option, index) => {
+
+        const button = document.createElement("button");
+
+        button.className = "quiz-option";
+
+        button.textContent =
+            `${String.fromCharCode(65 + index)}. ${option}`;
+
+        button.addEventListener("click", function () {
+            checkAnswer(index);
+        });
+
+        optionsArea.appendChild(button);
+
+    });
+
+    nextButton.hidden = true;
+
+}
+
+
+// ========================================
+// 判斷答案
+// ========================================
+
+function checkAnswer(selectedIndex) {
+
+    if (hasAnswered) return;
+
+    hasAnswered = true;
+
+    const question = currentQuestions[currentQuestionIndex];
+
+    const buttons = optionsArea.querySelectorAll(".quiz-option");
+
+    // 停用所有選項，避免重複作答
+    buttons.forEach(button => {
+        button.disabled = true;
+    });
+
+    // 標示正確答案
+    buttons[question.answer].classList.add("correct");
+
+    // 判斷是否答對
+    if (selectedIndex === question.answer) {
+
+        score += 10;
+
+        scoreText.textContent = `${score} 分`;
+
+        feedbackArea.className = "quiz-feedback correct";
+
+        feedbackArea.textContent =
+            `答對了！+10 分。${question.explanation || ""}`;
+
+    } else {
+
+        buttons[selectedIndex].classList.add("wrong");
+
+        feedbackArea.className = "quiz-feedback wrong";
+
+        feedbackArea.textContent =
+            `答錯了！正確答案是：${question.options[question.answer]}。${question.explanation || ""}`;
+
+    }
+
+    feedbackArea.hidden = false;
+
+    // 最後一題顯示完成按鈕
+    nextButton.textContent =
+        currentQuestionIndex === currentQuestions.length - 1
+            ? "查看成績"
+            : "下一題";
+
+    nextButton.hidden = false;
+
+}
+
+
+// ========================================
+// 下一題
+// ========================================
+
+function nextQuestion() {
+
+    currentQuestionIndex++;
+
+    if (currentQuestionIndex < currentQuestions.length) {
+
+        showQuestion();
+
+    } else {
+
+        showResult();
+
+    }
+
+}
+
+
+// ========================================
+// 顯示最終成績
+// ========================================
+
+function showResult() {
+
+    questionNumber.textContent = "挑戰完成！";
+
+    questionTitle.textContent =
+        `你總共獲得 ${score} 分！`;
+
+    imageArea.hidden = true;
+
+    optionsArea.innerHTML = "";
+
+    feedbackArea.hidden = false;
+    feedbackArea.className = "quiz-feedback correct";
+
+    feedbackArea.textContent =
+        `本次答對 ${score / 10} 題，共 ${currentQuestions.length} 題。`;
+
+    progressText.textContent =
+        `${currentQuestions.length} / ${currentQuestions.length}`;
+
+    progressFill.style.width = "100%";
+
+    nextButton.hidden = true;
+
+    startButton.textContent = "再挑戰一次";
+    startButton.hidden = false;
+
+}
+
+
+// ========================================
+// 按鈕事件
+// ========================================
+
+startButton.addEventListener("click", startQuiz);
+
+nextButton.addEventListener("click", nextQuestion);
+
 
