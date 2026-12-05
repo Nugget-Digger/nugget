@@ -277,16 +277,22 @@ function nextQuestion() {
 // 顯示最終成績
 // ========================================
 
+
 function showResult() {
 
-   if (score > bestScore) {
+    // 如果本次分數超過歷史紀錄，就更新最高分
+    if (score > bestScore) {
 
-    bestScore = score;
+        bestScore = score;
 
-    localStorage.setItem("aaQuizBestScore", bestScore);
+        localStorage.setItem("aaQuizBestScore", bestScore);
 
+    }
+
+    // 更新歷史最高分顯示
     bestScoreText.textContent = `${bestScore} 分`;
 
+    // 顯示完成畫面
     questionNumber.textContent = "挑戰完成！";
 
     questionTitle.textContent =
@@ -299,8 +305,8 @@ function showResult() {
     feedbackArea.hidden = false;
     feedbackArea.className = "quiz-feedback correct";
 
-feedbackArea.textContent =
-    `本次答對 ${score / 10} 題，共 ${currentQuestions.length} 題。歷史最高分：${bestScore} 分。`;
+    feedbackArea.textContent =
+        `本次答對 ${score / 10} 題，共 ${currentQuestions.length} 題。歷史最高分：${bestScore} 分。`;
 
     progressText.textContent =
         `${currentQuestions.length} / ${currentQuestions.length}`;
@@ -313,6 +319,7 @@ feedbackArea.textContent =
     startButton.hidden = false;
 
 }
+
 
 
 // ========================================
