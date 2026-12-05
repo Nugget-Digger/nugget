@@ -161,7 +161,7 @@ const quizQuestions = [
 
         answer: 3,
         explanation: "Summon是召喚的意思，學好英文也很重要。"
-    }
+    },
 {
         question: "我第一次加入遊戲，應該先遊玩哪個模式?",
         image: "",
@@ -245,7 +245,7 @@ const quizQuestions = [
 
         answer: 1,
         explanation: "Golden(黃金)可以使一隻角色的賺錢能力提升20%，是最適合錢塔的特質。"
-    }
+    },
 {
         question: "我們要給一隻角色獲得特質，需要使用什麼作為媒介?",
         image: "",
