@@ -1591,10 +1591,7 @@ a {
     align-items: stretch;
 }
 
-/* 每張紀錄固定寬度，不會被壓縮 */
-.maintenance-card {
-    flex: 0 0 280px;
-}
+/* flex每張紀錄固定寬度，不會被壓縮 */
 
 .maintenance-card {
     padding: 22px;
@@ -1604,6 +1601,7 @@ a {
     border-radius: 13px;
 
     transition: .2s;
+    flex: 0 0 280px;
 }
 
 .maintenance-card:hover {
