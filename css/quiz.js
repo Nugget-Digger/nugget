@@ -78,7 +78,7 @@ const quizQuestions = [
     },
    {
         question: "這張圖片是什麼特質?",
-        image: "images/Sniper.png",
+        image: "images/Trait_Sniper.png",
 
         options: [
             "Nimble",
