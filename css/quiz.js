@@ -279,6 +279,14 @@ function nextQuestion() {
 
 function showResult() {
 
+   if (score > bestScore) {
+
+    bestScore = score;
+
+    localStorage.setItem("aaQuizBestScore", bestScore);
+
+    bestScoreText.textContent = `${bestScore} 分`;
+
     questionNumber.textContent = "挑戰完成！";
 
     questionTitle.textContent =
@@ -291,8 +299,8 @@ function showResult() {
     feedbackArea.hidden = false;
     feedbackArea.className = "quiz-feedback correct";
 
-    feedbackArea.textContent =
-        `本次答對 ${score / 10} 題，共 ${currentQuestions.length} 題。`;
+feedbackArea.textContent =
+    `本次答對 ${score / 10} 題，共 ${currentQuestions.length} 題。歷史最高分：${bestScore} 分。`;
 
     progressText.textContent =
         `${currentQuestions.length} / ${currentQuestions.length}`;
