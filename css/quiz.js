@@ -148,61 +148,6 @@ const quizQuestions = [
         answer: 1,
         explanation: "他在尋找輸出跟輔助位，皇冠圖案只是拿來當裝飾。"
     },
-   
-
-
-   
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-   
     {
         question: "我要在哪裡可以抽取角色?",
         image: "",
@@ -295,7 +240,7 @@ const quizQuestions = [
             "Divine",
             "Golden",
             "Celestial",
-            "Godspeed"
+            "Adept"
         ],
 
         answer: 1,
@@ -313,22 +258,37 @@ const quizQuestions = [
         ],
 
         answer: 0,
-        explanation: "Star Remnants以及Reroll Tokens。"
+        explanation: "Star Remnants以及Reroll Tokens都可以給角色洗特質。"
+    }
+{
+        question: "如何獲得更好的角色?",
+        image: "",
+
+        options: [
+            "觀看修空空的影片",
+            "查看本站的角色排行榜",
+            "擁有超恐怖的運氣",
+            "以上皆是"
+        ],
+
+        answer: 3,
+        explanation: "修空空牛炸了。"
+    }
+{
+        question: "當我們碰到打不過的關卡，可以採取以下哪個措施?",
+        image: "",
+
+        options: [
+            "撥打110",
+            "使用遊戲的尋找組隊功能",
+            "向關卡BOSS求情",
+            "登出人生"
+        ],
+
+        answer: 1,
+        explanation: "遊戲有內建的尋找組隊功能，大家可以多加利用，不要輕易放棄！"
     }
 
-
-
-
-
-
-
-
-
-
-
-
-
-   
 
     // 之後繼續新增，直到總共 20 題
 
