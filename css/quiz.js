@@ -107,19 +107,50 @@ const quizQuestions = [
     },
 
    {
-        question: "這張圖片是什麼特質?",
-        image: "images/Trait_Reaper.png",
+        question: "關於這張圖片的卡池敘述何者正確?",
+        image: "images/summon normal.png",
 
         options: [
-            "Unique",
-            "Reaper",
-            "Divine",
-            "Sniper"
+            "抽取這卡池的寶石可以在關卡內獲得",
+            "這卡池可以透過指南針自主選擇角色",
+            "這卡池的寶石需要透過兌換獲得",
+            "以上皆非"
+        ],
+
+        answer: 2,
+        explanation: "圖片上都有顯示兌換寶石了，能選錯也是神了。"
+    },
+{
+        question: "關於這張圖片的卡池敘述何者正確?",
+        image: "images/summon special.png",
+
+        options: [
+            "這卡池保底是500抽",
+            "這卡池可以透過指南針自主選擇角色",
+            "這卡池不會抽到Mythic以外的角色",
+            "以上皆是"
         ],
 
         answer: 1,
-        explanation: "這張圖片是Reaper，中文圈通常稱呼死神。"
+        explanation: "卡池保底是400抽，這個卡池全部稀有度的角色都有可能抽到。"
     },
+   {
+        question: "這張圖片上的人他在做什麼?",
+        image: "images/hosting.png",
+
+        options: [
+            "揪團打關卡，尋找躺分位",
+            "揪團打關卡，尋找輸出位跟輔助位",
+            "他在找男朋友",
+            "揪團打關卡，尋找有皇冠角色的玩家"
+        ],
+
+        answer: 1,
+        explanation: "他在尋找輸出跟輔助位，皇冠圖案只是拿來當裝飾。"
+    },
+
+
+   
 
 
 
