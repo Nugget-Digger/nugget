@@ -384,6 +384,8 @@ function startQuiz() {
 
 function showQuestion() {
 
+    // 顯示選項區域
+    optionsArea.hidden = false;
     const question = currentQuestions[currentQuestionIndex];
 
     hasAnswered = false;
