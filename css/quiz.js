@@ -175,7 +175,7 @@ const quizQuestions = [
 
         answer: 0,
         explanation: "應該先推主線關卡，後面才能解鎖其他模式。"
-    }
+    },
 {
         question: "Special卡池的保底是多少抽?",
         image: "",
