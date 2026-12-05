@@ -8,7 +8,7 @@ const quizQuestions = [
 
     {
         question: "這張圖片是什麼特質?",
-        image: "images/",
+        image: "images/Trait_Unique",
 
         options: [
             "Unique",
@@ -18,22 +18,22 @@ const quizQuestions = [
         ],
 
         answer: 1,
-        explanation: "這裡填入答案解析"
+        explanation: "這張圖片是Unique，中文圈通常稱呼皇冠。"
     },
 
     {
-        question: "這裡填入第二題題目",
-        image: "images/題目圖片.png",
+        question: "我要在哪裡可以抽取角色?",
+        image: "",
 
         options: [
-            "選項 A",
-            "選項 B",
-            "選項 C",
-            "選項 D"
+            "Play",
+            "Raid",
+            "Challenges",
+            "Summon"
         ],
 
-        answer: 2,
-        explanation: "這裡填入答案解析"
+        answer: 4,
+        explanation: "Summon是召喚的意思，學好英文也很重要。"
     }
 
     // 之後繼續新增，直到總共 20 題
