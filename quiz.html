@@ -98,7 +98,83 @@
             </div>
         </section>
 
-        <!-- 正式答題區：下一階段製作 -->
+
+<!-- 知識挑戰答題區 -->
+<section class="section quiz-section">
+
+    <div class="section-heading">
+        <span class="eyebrow">LET'S CHALLENGE</span>
+        <h2>開始挑戰</h2>
+        <p>準備好就開始測試你的 AA 知識吧！</p>
+    </div>
+
+    <div class="quiz-container">
+
+        <!-- 挑戰資訊 -->
+        <div class="quiz-info">
+            <div class="quiz-progress">
+                <span>題目進度</span>
+                <strong id="quiz-progress">0 / 10</strong>
+            </div>
+
+            <div class="quiz-score">
+                <span>目前分數</span>
+                <strong id="quiz-score">0 分</strong>
+            </div>
+        </div>
+
+        <!-- 進度條 -->
+        <div class="quiz-progress-bar">
+            <div id="quiz-progress-fill"></div>
+        </div>
+
+        <!-- 題目 -->
+        <div class="quiz-question-area">
+
+            <span class="quiz-question-number" id="question-number">
+                準備開始
+            </span>
+
+            <h3 id="question-title">
+                按下開始挑戰，看看你對 AA 有多了解！
+            </h3>
+
+            <!-- 題目圖片：沒有圖片時會隱藏 -->
+            <div class="quiz-image" id="quiz-image-area" hidden>
+                <img id="question-image" src="" alt="題目圖片">
+            </div>
+
+            <!-- 選項 -->
+            <div class="quiz-options" id="quiz-options">
+
+                <button class="quiz-option" disabled>A. 選項一</button>
+                <button class="quiz-option" disabled>B. 選項二</button>
+                <button class="quiz-option" disabled>C. 選項三</button>
+                <button class="quiz-option" disabled>D. 選項四</button>
+
+            </div>
+
+            <!-- 答題結果 -->
+            <div class="quiz-feedback" id="quiz-feedback" hidden>
+            </div>
+
+            <!-- 操作按鈕 -->
+            <div class="quiz-actions">
+                <button class="btn btn-primary" id="quiz-start">
+                    開始挑戰
+                </button>
+
+                <button class="btn btn-primary" id="quiz-next" hidden>
+                    下一題
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
 
     </main>
 
