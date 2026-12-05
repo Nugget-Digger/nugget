@@ -20,7 +20,157 @@ const quizQuestions = [
         answer: 0,
         explanation: "這張圖片是Unique，中文圈通常稱呼皇冠。"
     },
+{
+        question: "這張圖片是什麼特質?",
+        image: "images/Trait_Divine.png",
 
+        options: [
+            "Range",
+            "Golden",
+            "Divine",
+            "Culling"
+        ],
+
+        answer: 2,
+        explanation: "這張圖片是Divine，中文圈通常稱呼天使。"
+    },
+{
+        question: "這張圖片是什麼特質?",
+        image: "images/Trait_Golden.png",
+
+        options: [
+            "Culling",
+            "Sniper",
+            "Divine",
+            "Golden"
+        ],
+
+        answer: 3,
+        explanation: "這張圖片是Golden，中文圈通常稱呼黃金。"
+    },
+{
+        question: "這張圖片是什麼特質?",
+        image: "images/Trait_Celestial.png",
+
+        options: [
+            "Nimble",
+            "Reaper",
+            "Culling",
+            "Celestial"
+        ],
+
+        answer: 3,
+        explanation: "這張圖片是Celestial，中文圈通常稱呼月亮。"
+    },
+{
+        question: "這張圖片是什麼特質?",
+        image: "images/Trait_Reaper.png",
+
+        options: [
+            "Unique",
+            "Reaper",
+            "Divine",
+            "Superior"
+        ],
+
+        answer: 1,
+        explanation: "這張圖片是Reaper，中文圈通常稱呼死神。"
+    },
+   {
+        question: "這張圖片是什麼特質?",
+        image: "images/Sniper.png",
+
+        options: [
+            "Nimble",
+            "Reaper",
+            "Godspeed",
+            "Sniper"
+        ],
+
+        answer: 3,
+        explanation: "這張圖片是Reaper，中文圈通常稱呼狙擊。"
+    },
+
+   {
+        question: "這張圖片是什麼特質?",
+        image: "images/Trait_Godspeed.png",
+
+        options: [
+            "Godspeed",
+            "Celestial",
+            "Adept",
+            "Sniper"
+        ],
+
+        answer: 0,
+        explanation: "這張圖片是Godspeed，中文圈通常稱呼閃電。"
+    },
+
+   {
+        question: "這張圖片是什麼特質?",
+        image: "images/Trait_Reaper.png",
+
+        options: [
+            "Unique",
+            "Reaper",
+            "Divine",
+            "Sniper"
+        ],
+
+        answer: 1,
+        explanation: "這張圖片是Reaper，中文圈通常稱呼死神。"
+    },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
     {
         question: "我要在哪裡可以抽取角色?",
         image: "",
