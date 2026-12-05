@@ -148,6 +148,7 @@ const quizQuestions = [
         answer: 1,
         explanation: "他在尋找輸出跟輔助位，皇冠圖案只是拿來當裝飾。"
     },
+   
 
 
    
@@ -300,6 +301,21 @@ const quizQuestions = [
         answer: 1,
         explanation: "Golden(黃金)可以使一隻角色的賺錢能力提升20%，是最適合錢塔的特質。"
     }
+{
+        question: "我們要給一隻角色獲得特質，需要使用什麼作為媒介?",
+        image: "",
+
+        options: [
+            "Star Remnants",
+            "Gem",
+            "Divine Wish",
+            "Stats Cube"
+        ],
+
+        answer: 0,
+        explanation: "Star Remnants以及Reroll Tokens。"
+    }
+
 
 
 
