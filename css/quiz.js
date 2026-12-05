@@ -53,6 +53,14 @@ let hasAnswered = false;
 // 取得 HTML 元素
 const progressText = document.getElementById("quiz-progress");
 const scoreText = document.getElementById("quiz-score");
+const bestScoreText = document.getElementById("quiz-best-score");
+
+// 讀取歷史最高分
+let bestScore = Number(localStorage.getItem("aaQuizBestScore")) || 0;
+
+// 顯示歷史最高分
+bestScoreText.textContent = `${bestScore} 分`;
+
 const progressFill = document.getElementById("quiz-progress-fill");
 
 const questionNumber = document.getElementById("question-number");
