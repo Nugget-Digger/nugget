@@ -8,7 +8,7 @@ const quizQuestions = [
 
     {
         question: "這張圖片是什麼特質?",
-        image: "images/Trait_Unique",
+        image: "images/Trait_Unique.png",
 
         options: [
             "Unique",
@@ -17,7 +17,7 @@ const quizQuestions = [
             "Sniper"
         ],
 
-        answer: 1,
+        answer: 0,
         explanation: "這張圖片是Unique，中文圈通常稱呼皇冠。"
     },
 
@@ -32,7 +32,7 @@ const quizQuestions = [
             "Summon"
         ],
 
-        answer: 4,
+        answer: 3,
         explanation: "Summon是召喚的意思，學好英文也很重要。"
     }
 
