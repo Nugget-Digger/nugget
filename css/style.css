@@ -1584,19 +1584,16 @@ a {
 
 /* 更新與維護紀錄 */
 .maintenance-list {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    display: flex;
     gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+    align-items: stretch;
 }
 
+/* 每張紀錄固定寬度，不會被壓縮 */
 .maintenance-card {
-    padding: 22px;
-
-    background: linear-gradient(145deg, #17213a, #11192b);
-    border: 1px solid var(--line);
-    border-radius: 13px;
-
-    transition: .2s;
+    flex: 0 0 280px;
 }
 
 .maintenance-card:hover {
@@ -1627,10 +1624,6 @@ a {
 
     .report-form {
         padding: 18px;
-    }
-
-    .maintenance-list {
-        grid-template-columns: 1fr;
     }
 
 }
