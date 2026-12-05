@@ -1773,4 +1773,39 @@ a {
         height: 105px;
     }
 }
+/* ========================================
+   23. 首頁與關於本站主視覺圖片大小
+======================================== */
+
+/* 首頁圖片 */
+.home-hero .hero-art {
+    width: 88%;
+    max-width: 460px;
+    justify-self: end;
+}
+
+/* 關於本站圖片 */
+.about-hero .hero-art {
+    width: 72%;
+    max-width: 390px;
+    justify-self: end;
+}
+
+/* 關於本站 Logo 保持完整，不裁切 */
+.about-hero .hero-art img {
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}
+
+/* 手機版圖片調整 */
+@media (max-width: 760px) {
+
+    .home-hero .hero-art,
+    .about-hero .hero-art {
+        width: 100%;
+        max-width: 420px;
+        justify-self: center;
+    }
+
+}
 
