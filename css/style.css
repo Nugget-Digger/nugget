@@ -2060,3 +2060,19 @@ a {
     outline: 2px solid #b8b5ff;
     outline-offset: 4px;
 }
+/* 歷史最高分 */
+.quiz-best {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.quiz-best span {
+    color: #aab5d0;
+    font-size: 14px;
+}
+
+.quiz-best strong {
+    color: #ffd875;
+    font-size: 22px;
+}
