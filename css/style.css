@@ -870,6 +870,10 @@ a {
   width: 100%;
   max-width: 480px;
 
+  max-height: 85vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+
   padding: 30px;
 
   background: #171a2b;
@@ -883,30 +887,6 @@ a {
   box-shadow: 0 15px 60px rgba(0, 0, 0, .5);
 
   animation: adSlideIn .35s ease;
-}
-
-/* 關閉按鈕 */
-
-.ad-close {
-  position: absolute;
-  top: 12px;
-  right: 15px;
-
-  width: 32px;
-  height: 32px;
-
-  border: none;
-  border-radius: 50%;
-
-  background: rgba(255, 255, 255, .1);
-  color: #ffffff;
-
-  font-size: 22px;
-  cursor: pointer;
-}
-
-.ad-close:hover {
-  background: rgba(255, 255, 255, .25);
 }
 
 /* 廣告標籤 */
@@ -2075,4 +2055,16 @@ a {
 .quiz-best strong {
     color: #ffd875;
     font-size: 22px;
+}
+
+/* ========================================
+   手機版廣告視窗
+======================================== */
+
+@media (max-width: 600px) {
+  .ad-popup {
+    width: calc(100% - 32px);
+    max-height: 85dvh;
+    padding: 22px;
+  }
 }
