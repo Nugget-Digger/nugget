@@ -2133,3 +2133,31 @@ a {
   border-color: rgba(150, 130, 255, 0.7);
   transform: rotate(90deg);
 }
+
+/* ========================================
+   全站捲軸美化
+======================================== */
+
+/* Chrome / Edge */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b1020;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(150, 130, 255, 0.45);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(150, 130, 255, 0.8);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(150, 130, 255, 0.55) #0b1020;
+}
