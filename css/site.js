@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   
 const apexAd = {
-  image: 'images/apex-ad.png',
+  image: 'images/apex-ad.jpeg',
 
   title: 'APEX 排位代打｜站主賣藝！',
 
