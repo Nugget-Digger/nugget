@@ -2068,3 +2068,68 @@ a {
     padding: 22px;
   }
 }
+
+/* ========================================
+   廣告視窗：捲軸美化
+======================================== */
+
+/* Chrome / Edge */
+.ad-popup::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ad-popup::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ad-popup::-webkit-scrollbar-thumb {
+  background: rgba(150, 130, 255, 0.45);
+  border-radius: 10px;
+}
+
+.ad-popup::-webkit-scrollbar-thumb:hover {
+  background: rgba(150, 130, 255, 0.8);
+}
+
+/* Firefox */
+.ad-popup {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(150, 130, 255, 0.55) transparent;
+}
+
+
+/* ========================================
+   廣告視窗：關閉按鈕
+======================================== */
+
+.ad-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.ad-close:hover {
+  background: rgba(150, 130, 255, 0.3);
+  border-color: rgba(150, 130, 255, 0.7);
+  transform: rotate(90deg);
+}
