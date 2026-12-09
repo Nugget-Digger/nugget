@@ -2164,12 +2164,23 @@ a {
 }
 
 
+
 /* 手機版背景修正 */
 @media (max-width: 760px) {
   body {
-    background-attachment: scroll;
-    background-position: center top;
-    background-size: auto 100%;
-    background-repeat: repeat-y;
+    background-color: var(--bg);
+
+    background-image:
+      linear-gradient(
+        rgba(11, 16, 32, .78),
+        rgba(11, 16, 32, .88)
+      ),
+      url("../images/aa-background.jpeg");
+
+    background-position: center top, center top;
+    background-size: 100% 100%, 100% auto;
+    background-repeat: no-repeat, repeat-y;
+    background-attachment: scroll, scroll;
   }
 }
+
