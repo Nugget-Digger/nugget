@@ -19,6 +19,7 @@ if (menuButton && nav) {
 }
 
 
+
 /* ========================================
    02. 非首頁隨機圖片廣告
 ======================================== */
@@ -32,32 +33,87 @@ document.addEventListener('DOMContentLoaded', function () {
     .toLowerCase();
 
   // 首頁不顯示廣告
-  if (
-    currentPage === '' ||
-    currentPage === 'index.html'
-  ) {
+  if (currentPage === '' || currentPage === 'index.html') {
     return;
   }
 
-  // 每次進入非首頁，有 50% 機率顯示廣告
-  if (Math.random() > 0.5) {
+  // 廣告出現機率（70%）
+  if (Math.random() > 0.7) {
     return;
   }
 
-  // 廣告圖片清單
-  const adImages = [
+  // ========================================
+  // APEX 代打廣告：可自行修改以下內容
+  // ========================================
+
+  
+const apexAd = {
+  image: 'images/apex-ad.png',
+
+  title: 'APEX 排位代打｜站主賣藝！',
+
+  description:
+    '多季鑽石、三次大師經歷，最高接至鑽石！' +
+
+    '\n\n【代打價格｜新台幣】' +
+    '\n新手～黃金：每階 NT$100' +
+    '\n黃金～白金：每階 NT$150' +
+    '\n白金～鑽石：每階 NT$200' +
+
+    '\n\n價格皆可詳談，依實際需求報價。' +
+
+    '\n\n【服務特色】' +
+    '\n全程直播，真人手打。' +
+
+    '\n\n【付款方式】' +
+    '\n銀行匯款／超商代碼／8591' +
+
+    '\n\n【聯絡方式】' +
+    '\nLINE ID：gt5433' +
+    '\n有興趣歡迎私訊洽詢！' +
+
+    '\n\n【風險提醒】' +
+    '\n代打涉及 EA 帳號共享，可能違反 EA 相關規範。' +
+    '\n若因此遭到帳號限制或封鎖，站主不負責，請自行評估風險。' +
+
+    '\n\n站主賣藝，有興趣可以看看！',
+
+  buttonText: '立即洽詢',
+
+  link: ''
+};
+
+
+  // ========================================
+  // AA 攻略站原本廣告
+  // ========================================
+
+  const aaAdImages = [
     'images/ad1.png',
     'images/ad2.png',
     'images/ad3.png',
     'images/ad4.png'
   ];
 
-  // 隨機選擇一張圖片
-  const randomIndex = Math.floor(
-    Math.random() * adImages.length
-  );
+  const aaAd = {
+    image: aaAdImages[
+      Math.floor(Math.random() * aaAdImages.length)
+    ],
+    title: '歡迎來到 AA 攻略站！',
+    description:
+      '探索更多 Anime Adventures 攻略、角色推薦與最新遊戲資訊。',
+    buttonText: '',
+    link: ''
+  };
 
-  const selectedAd = adImages[randomIndex];
+  // ========================================
+  // 隨機決定廣告類型
+  // APEX 80% / AA 20%
+  // ========================================
+
+  const selectedAd = Math.random() < 0.6
+    ? apexAd
+    : aaAd;
 
   // 建立廣告背景
   const overlay = document.createElement('div');
@@ -72,21 +128,26 @@ document.addEventListener('DOMContentLoaded', function () {
       </button>
 
       <span class="ad-label">
-        廣告示意
+        ${selectedAd === apexAd ? '服務廣告' : '廣告示意'}
       </span>
 
       <div class="ad-banner">
-        <img src="${selectedAd}" alt="廣告圖片">
+        <img src="${selectedAd.image}" alt="廣告圖片">
       </div>
 
       <h2 id="adTitle">
-        歡迎來到 AA 攻略站！
+        ${selectedAd.title}
       </h2>
 
       <p>
-        探索更多 Anime Adventures 攻略、
-        角色推薦與最新遊戲資訊。
+        ${selectedAd.description}
       </p>
+
+      ${
+        selectedAd.link
+          ? `<a class="text-link" href="${selectedAd.link}" target="_blank" rel="noopener">${selectedAd.buttonText} ↗</a>`
+          : ''
+      }
 
       <span class="ad-hint">
         點擊右上角 × 即可關閉此視窗
@@ -98,7 +159,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // 將廣告加入網頁
   document.body.appendChild(overlay);
 
-  // 關閉廣告按鈕
+  // 關閉廣告
   const closeButton = overlay.querySelector('.ad-close');
 
   function closeAd() {
@@ -107,22 +168,18 @@ document.addEventListener('DOMContentLoaded', function () {
 
   closeButton.addEventListener('click', closeAd);
 
-  // 點擊背景關閉廣告
+  // 點擊背景關閉
   overlay.addEventListener('click', function (event) {
-
     if (event.target === overlay) {
       closeAd();
     }
-
   });
 
-  // 按 ESC 關閉廣告
+  // 按 ESC 關閉
   document.addEventListener('keydown', function (event) {
-
     if (event.key === 'Escape') {
       closeAd();
     }
-
   });
 
 });
