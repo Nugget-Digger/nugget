@@ -2162,3 +2162,14 @@ a {
   scrollbar-width: thin;
   scrollbar-color: rgba(150, 130, 255, 0.55) #0b1020;
 }
+
+
+/* 手機版背景修正 */
+@media (max-width: 760px) {
+  body {
+    background-attachment: scroll;
+    background-position: center top;
+    background-size: auto 100%;
+    background-repeat: repeat-y;
+  }
+}
