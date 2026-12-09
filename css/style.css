@@ -52,9 +52,9 @@ body {
     ),
     url("../images/aa-background.jpeg");
 
-  background-position: center top;
-  background-size: cover;
-  background-repeat: no-repeat;
+  background-position: center top, center top;
+  background-size: 100% 100%, 100vw auto;
+  background-repeat: no-repeat, repeat-y;
   background-attachment: scroll;
 
   color: var(--text);
