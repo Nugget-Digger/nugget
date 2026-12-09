@@ -139,7 +139,7 @@ const apexAd = {
         ${selectedAd.title}
       </h2>
 
-      <p>
+      <p style="white-space: pre-line;">
         ${selectedAd.description}
       </p>
 
