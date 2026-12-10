@@ -296,11 +296,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
 document.addEventListener('DOMContentLoaded', function () {
 
-  // 手機版不建立按鈕
-  if (window.innerWidth <= 760) {
-    return;
-  }
-
   // 讀取上次儲存的版面狀態
   const savedLayout = localStorage.getItem('aa-wide-layout');
 
