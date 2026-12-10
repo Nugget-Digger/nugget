@@ -2237,3 +2237,27 @@ html.wide-layout .about-hero .hero-art {
   max-width: 280px;
 }
 
+/* ========================================
+   電腦版寬度放大時：限制圖片區域
+======================================== */
+
+@media (min-width: 761px) {
+
+  /* 1. 攻略頁：影片縮圖維持原本寬度 */
+  html.wide-layout .video-panel {
+    grid-template-columns: minmax(0, 612px) minmax(0, 1fr);
+  }
+
+  /* 2. 角色排行榜：卡片維持原本大小，增加排列欄數 */
+  html.wide-layout .unit-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 350px));
+  }
+
+  /* 3. 更新資訊：橫幅維持原本大小並置中 */
+  html.wide-layout .image-banner {
+    max-width: 1112px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+}
