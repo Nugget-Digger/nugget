@@ -2227,14 +2227,9 @@ html.wide-layout {
 }
 
 
-/* 放寬版面時，圖片不跟著放大 */
-html.wide-layout img {
+/* 放寬版面時，圖片維持原本比例 */
+.wide-layout img {
   max-width: 100%;
   height: auto;
+  object-fit: contain;
 }
-
-/* 一般圖片維持原本尺寸 */
-html.wide-layout img:not(.logo img) {
-  width: auto;
-}
-
