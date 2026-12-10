@@ -2226,3 +2226,9 @@ html.wide-layout {
   }
 }
 
+/* 放寬版面時，圖片維持原本比例 */
+.wide-layout img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
