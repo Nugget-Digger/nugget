@@ -2226,10 +2226,14 @@ html.wide-layout {
   }
 }
 
-
-/* 放寬版面時，圖片維持原本比例 */
-.wide-layout img {
-  max-width: 100%;
-  height: auto;
-  object-fit: contain;
+/* 放寬版面時，首頁主視覺圖片維持原本尺寸 */
+html.wide-layout .home-hero .hero-art {
+  width: 75%;
+  max-width: 380px;
 }
+
+html.wide-layout .about-hero .hero-art {
+  width: 55%;
+  max-width: 280px;
+}
+
