@@ -289,3 +289,62 @@ document.addEventListener('DOMContentLoaded', function () {
 
 });
 
+
+/* ========================================
+   05. 電腦版網站寬度切換
+======================================== */
+
+document.addEventListener('DOMContentLoaded', function () {
+
+  // 手機版不建立按鈕
+  if (window.innerWidth <= 760) {
+    return;
+  }
+
+  // 讀取上次儲存的版面狀態
+  const savedLayout = localStorage.getItem('aa-wide-layout');
+
+  if (savedLayout === 'true') {
+    document.documentElement.classList.add('wide-layout');
+  }
+
+  // 建立浮動按鈕
+  const toggleButton = document.createElement('button');
+
+  toggleButton.className = 'layout-width-toggle';
+  toggleButton.type = 'button';
+
+  // 更新按鈕文字與圖示
+  function updateButton() {
+
+    const isWide = document.documentElement.classList.contains('wide-layout');
+
+    toggleButton.innerHTML = isWide
+      ? '<span>⤢</span> 恢復版面'
+      : '<span>⛶</span> 放寬版面';
+
+    toggleButton.setAttribute(
+      'aria-label',
+      isWide ? '恢復原本版面寬度' : '放寬網站版面'
+    );
+  }
+
+  updateButton();
+
+  // 點擊切換
+  toggleButton.addEventListener('click', function () {
+
+    const isWide = document.documentElement.classList.toggle('wide-layout');
+
+    localStorage.setItem('aa-wide-layout', String(isWide));
+
+    updateButton();
+
+  });
+
+  // 加入頁面
+  document.body.appendChild(toggleButton);
+
+});
+
+
